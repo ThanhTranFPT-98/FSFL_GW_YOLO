@@ -1,0 +1,10 @@
+path: D:/Personal_Project/DSA_project/Code/FSFL_GW_yolo
+train: images/train
+val: images/val
+test: images/test
+
+# number of classes
+nc: 1
+
+# class names
+names: ['stone']
